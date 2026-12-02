@@ -1,0 +1,349 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Atelier Sialkot</title>
+  <meta name="description" content="Explore haircuts, skin fades, beard styling, and our studio interior in Sialkot.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  content: ['./index.html', './src/**/*.{js,jsx,ts,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#171717',
+        'on-primary': '#F7F6F2',
+        'secondary': '#F7F6F2',
+        'on-secondary': '#222222',
+        'accent': '#A68A64',
+        'accent-text': '#725A38',
+        'on-accent': '#171717',
+        'surface': '#F7F6F2',
+        'on-surface': '#222222',
+        'surface-container-low': '#F2F1ED',
+        'surface-container': '#EAE8E3',
+        'surface-container-high': '#E3E2DF',
+        'on-surface-variant': '#5E5F5C',
+        'muted-grey': '#777777',
+        'outline': '#777774',
+        'outline-variant': '#D6D4CE',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2D5A3C',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+        'image-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-12 h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="index.html" class="flex flex-col">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tracking-wider uppercase leading-none">Atelier Sialkot</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text uppercase tracking-widest mt-1">Men&#39;s Grooming</span>
+      </a>
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="index.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Home</a>
+        <a href="services.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Services</a>
+        <a href="about.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface border-b border-accent pb-1">Gallery</a>
+        <a href="contact.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</a>
+      </nav>
+      <div class="flex items-center gap-gutter-md">
+        <a href="contact.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded-sm uppercase tracking-wider transition-colors duration-state-change hover:bg-accent hover:text-on-accent">
+          <span class="font-label text-label-lg">Book Appointment</span>
+        </a>
+        <button type="button" aria-label="Open menu" onclick="toggleMobileMenu()" class="lg:hidden inline-flex items-center justify-center w-10 h-10 border border-outline-variant bg-surface text-on-surface rounded-sm">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-outline-variant bg-surface px-gutter-lg py-gutter-lg">
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-md">
+        <a href="index.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant py-gutter-xs border-b border-outline-variant">Home</a>
+        <a href="services.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant py-gutter-xs border-b border-outline-variant">Services</a>
+        <a href="about.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant py-gutter-xs border-b border-outline-variant">About</a>
+        <a href="gallery.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface py-gutter-xs border-b border-outline-variant">Gallery</a>
+        <a href="contact.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface-variant py-gutter-xs border-b border-outline-variant">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header + Filter Bar -->
+    <section class="border-b border-outline-variant bg-surface-container-low py-16 md:py-24">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-12 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-lg uppercase tracking-widest text-accent-text">Lookbook</span>
+          <h1 class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase">Gallery</h1>
+        </div>
+
+        <div role="tablist" aria-label="Gallery categories" class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" onclick="filterGallery(&#39;all&#39;, this)" class="filter-btn bg-primary text-on-primary px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">All</button>
+          <button type="button" onclick="filterGallery(&#39;Haircuts&#39;, this)" class="filter-btn bg-surface border border-outline-variant text-on-surface px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg uppercase tracking-wider hover:border-primary transition-colors duration-state-change">Haircuts</button>
+          <button type="button" onclick="filterGallery(&#39;Fades&#39;, this)" class="filter-btn bg-surface border border-outline-variant text-on-surface px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg uppercase tracking-wider hover:border-primary transition-colors duration-state-change">Fades</button>
+          <button type="button" onclick="filterGallery(&#39;Beard Styling&#39;, this)" class="filter-btn bg-surface border border-outline-variant text-on-surface px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg uppercase tracking-wider hover:border-primary transition-colors duration-state-change">Beard Styling</button>
+          <button type="button" onclick="filterGallery(&#39;Interior&#39;, this)" class="filter-btn bg-surface border border-outline-variant text-on-surface px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg uppercase tracking-wider hover:border-primary transition-colors duration-state-change">Interior</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Masonry-Style Grid -->
+    <section class="max-w-[1280px] mx-auto px-gutter-lg md:px-12 py-16 md:py-24">
+      <div class="columns-1 sm:columns-2 lg:columns-3 gap-gutter-lg space-y-gutter-lg">
+
+        <article data-category="Haircuts" onclick="openLightbox(&#39;images/classic_cut.jpg&#39;, &#39;Tailored Classic Side-Part&#39;, &#39;Haircuts&#39;)" class="gallery-item break-inside-avoid group cursor-pointer bg-surface-container-low border border-outline-variant overflow-hidden">
+          <div class="overflow-hidden">
+            <img src="images/classic_cut.jpg" alt="Tailored classic side-part haircut" loading="lazy" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-text block">Haircuts</span>
+              <h2 class="font-title text-title-md text-on-surface">Tailored Side-Part</h2>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">open_in_full</span>
+          </div>
+        </article>
+
+        <article data-category="Interior" onclick="openLightbox(&#39;images/hero_barbershop.jpg&#39;, &#39;Main Grooming Stations&#39;, &#39;Interior&#39;)" class="gallery-item break-inside-avoid group cursor-pointer bg-surface-container-low border border-outline-variant overflow-hidden">
+          <div class="overflow-hidden">
+            <img src="images/hero_barbershop.jpg" alt="Main grooming stations with charcoal chairs and oak cabinetry" loading="lazy" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-text block">Interior</span>
+              <h2 class="font-title text-title-md text-on-surface">Main Grooming Floor</h2>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">open_in_full</span>
+          </div>
+        </article>
+
+        <article data-category="Fades" onclick="openLightbox(&#39;images/skin_fade.jpg&#39;, &#39;Precision Tapered Skin Fade&#39;, &#39;Fades&#39;)" class="gallery-item break-inside-avoid group cursor-pointer bg-surface-container-low border border-outline-variant overflow-hidden">
+          <div class="overflow-hidden">
+            <img src="images/skin_fade.jpg" alt="Precision tapered skin fade haircut" loading="lazy" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-text block">Fades</span>
+              <h2 class="font-title text-title-md text-on-surface">Tapered Skin Fade</h2>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">open_in_full</span>
+          </div>
+        </article>
+
+        <article data-category="Haircuts" onclick="openLightbox(&#39;images/hair_styling.jpg&#39;, &#39;Matte Finishing &amp; Grooming Care&#39;, &#39;Haircuts&#39;)" class="gallery-item break-inside-avoid group cursor-pointer bg-surface-container-low border border-outline-variant overflow-hidden">
+          <div class="overflow-hidden">
+            <img src="images/hair_styling.jpg" alt="Matte hair clay and amber glass grooming bottles" loading="lazy" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-text block">Haircuts</span>
+              <h2 class="font-title text-title-md text-on-surface">Natural Matte Finish</h2>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">open_in_full</span>
+          </div>
+        </article>
+
+        <article data-category="Beard Styling" onclick="openLightbox(&#39;images/beard_styling.jpg&#39;, &#39;Sculpted Beard &amp; Line-Up&#39;, &#39;Beard Styling&#39;)" class="gallery-item break-inside-avoid group cursor-pointer bg-surface-container-low border border-outline-variant overflow-hidden">
+          <div class="overflow-hidden">
+            <img src="images/beard_styling.jpg" alt="Sculpted full beard with clean cheek line" loading="lazy" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-text block">Beard Styling</span>
+              <h2 class="font-title text-title-md text-on-surface">Sculpted Beard &amp; Line-Up</h2>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">open_in_full</span>
+          </div>
+        </article>
+
+        <article data-category="Interior" onclick="openLightbox(&#39;images/interior_lounge.jpg&#39;, &#39;Lounge &amp; Wash Area&#39;, &#39;Interior&#39;)" class="gallery-item break-inside-avoid group cursor-pointer bg-surface-container-low border border-outline-variant overflow-hidden">
+          <div class="overflow-hidden">
+            <img src="images/interior_lounge.jpg" alt="Minimalist lounge and wash seating area" loading="lazy" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-text block">Interior</span>
+              <h2 class="font-title text-title-md text-on-surface">Lounge &amp; Wash Area</h2>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">open_in_full</span>
+          </div>
+        </article>
+
+        <article data-category="Beard Styling" onclick="openLightbox(&#39;images/hot_towel.jpg&#39;, &#39;Hot Towel &amp; Razor Prep&#39;, &#39;Beard Styling&#39;)" class="gallery-item break-inside-avoid group cursor-pointer bg-surface-container-low border border-outline-variant overflow-hidden">
+          <div class="overflow-hidden">
+            <img src="images/hot_towel.jpg" alt="Steamed linen towel and straight razor on slate tray" loading="lazy" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+          </div>
+          <div class="p-gutter-md flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm uppercase text-accent-text block">Beard Styling</span>
+              <h2 class="font-title text-title-md text-on-surface">Hot Towel Ritual</h2>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">open_in_full</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-primary/90 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-label="Expanded gallery image">
+    <div class="max-w-4xl w-full bg-surface border border-outline-variant rounded-sm overflow-hidden">
+      <div class="flex items-center justify-between p-gutter-md border-b border-outline-variant">
+        <div>
+          <span id="lightbox-category" class="font-label text-label-sm uppercase text-accent-text"></span>
+          <h3 id="lightbox-title" class="font-headline text-headline-md text-on-surface"></h3>
+        </div>
+        <button type="button" onclick="closeLightbox()" aria-label="Close lightbox" class="w-10 h-10 inline-flex items-center justify-center border border-outline-variant text-on-surface hover:border-primary">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="bg-primary flex items-center justify-center max-h-[768px] overflow-hidden" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+        <img id="lightbox-img" src alt class="max-h-[768px] w-auto object-contain" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-on-primary border-t border-outline">
+    <div class="max-w-[1280px] mx-auto px-gutter-lg md:px-12 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-outline">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="font-headline text-headline-md uppercase tracking-wider text-on-primary">Atelier Sialkot</span>
+          <p class="font-body text-body-md text-surface-container-high">A minimalist men&#39;s grooming studio concept crafted for Sialkot, Pakistan. Portfolio demonstration project.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-widest text-accent mb-gutter-xs">Navigation</span>
+          <a href="index.html" class="font-body text-body-md text-surface-container hover:text-accent">Home</a>
+          <a href="services.html" class="font-body text-body-md text-surface-container hover:text-accent">Services &amp; Pricing</a>
+          <a href="about.html" class="font-body text-body-md text-surface-container hover:text-accent">About Us</a>
+          <a href="gallery.html" class="font-body text-body-md text-surface-container hover:text-accent">Gallery</a>
+          <a href="contact.html" class="font-body text-body-md text-surface-container hover:text-accent">Contact &amp; Location</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-widest text-accent mb-gutter-xs">Services</span>
+          <a href="services.html" class="font-body text-body-md text-surface-container hover:text-accent">Classic Haircut</a>
+          <a href="services.html" class="font-body text-body-md text-surface-container hover:text-accent">Skin Fade</a>
+          <a href="services.html" class="font-body text-body-md text-surface-container hover:text-accent">Beard Styling</a>
+          <a href="services.html" class="font-body text-body-md text-surface-container hover:text-accent">Grooming Packages</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-widest text-accent mb-gutter-xs">Contact Placeholders</span>
+          <span class="font-body text-body-md text-surface-container">[Street Address Placeholder, Sialkot]</span>
+          <span class="font-body text-body-md text-surface-container">[WhatsApp Number Placeholder]</span>
+          <span class="font-body text-body-md text-surface-container">[Email Placeholder]</span>
+          <span class="font-body text-body-md text-surface-container">[Instagram URL Placeholder]</span>
+        </div>
+      </div>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-gutter-md text-surface-container-high font-body text-body-md">
+        <span>© <span id="copyright-year">2026</span> Atelier Sialkot. Portfolio Demonstration.</span>
+        <a href="privacy.html" class="hover:text-accent">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    function toggleMobileMenu() { document.getElementById('mobile-menu').classList.toggle('hidden'); }
+
+    function filterGallery(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary');
+        b.classList.add('bg-surface', 'border', 'border-outline-variant', 'text-on-surface');
+      });
+      btn.classList.add('bg-primary', 'text-on-primary');
+      btn.classList.remove('bg-surface', 'border', 'border-outline-variant', 'text-on-surface');
+
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    function openLightbox(src, title, category) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-img').alt = title;
+      document.getElementById('lightbox-title').textContent = title;
+      document.getElementById('lightbox-category').textContent = category;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+    }
+  </script>
+
+
+</body></html>
